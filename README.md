@@ -1,6 +1,6 @@
 # Elm Street Library
 
-A simple React app for browsing, searching, and checking out books from a library catalog. No AI features — just a clean catalog, search/filter, add-book form, and checkout/return tracking.
+A simple React app for browsing, searching, and checking out books from a library catalog. No AI features, just a clean catalog, search/filter, add-book form, and checkout/return tracking.
 
 ## Run locally
 
